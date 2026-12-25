@@ -1,0 +1,11 @@
+@tailwind base; @tailwind components; @tailwind utilities;
+* { font-family: 'Cairo', system-ui, sans-serif; }
+html { scroll-behavior: smooth; }
+body { background:#faf7f2; color:#1c1917; overflow-x:hidden; }
+@keyframes fadeUp { from{opacity:0;transform:translateY(24px)} to{opacity:1;transform:none} }
+@keyframes floaty { 0%,100%{transform:translateY(0)} 50%{transform:translateY(-10px)} }
+.reveal { animation: fadeUp .8s ease both; }
+.floaty { animation: floaty 5s ease-in-out infinite; }
+.card-img { transition: transform .6s cubic-bezier(.2,.8,.2,1); }
+.group:hover .card-img { transform: scale(1.07); }
+::-webkit-scrollbar{width:10px} ::-webkit-scrollbar-thumb{background:#b45309;border-radius:8px}
